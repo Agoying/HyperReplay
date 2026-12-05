@@ -22,6 +22,12 @@ HyperReplay 在后台持续把屏幕画面和音频编码进一个固定时长�
 > 包名：`com.hyperreplay`  
 > 当前版本：`1.0`
 
+<p align="center">
+  <a href="https://github.com/Agoying/HyperReplay/releases/latest">
+    <img alt="Download v1.0" src="https://img.shields.io/badge/Download-v1.0-34C759?style=for-the-badge" />
+  </a>
+</p>
+
 ---
 
 ## 截图
@@ -184,6 +190,8 @@ aapt2 compile → aapt2 link → javac → classes.jar → d8
 ---
 
 ## 安装
+
+> 直接下载：[HyperReplay-1.0.apk](https://github.com/Agoying/HyperReplay/releases/download/v1.0/HyperReplay-1.0.apk)
 
 ### 普通 Android
 
