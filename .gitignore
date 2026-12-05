@@ -1,0 +1,57 @@
+# Build output
+.build/
+dist/
+*.apk
+
+# Signing material — never commit
+*.keystore
+*.jks
+
+# Local reverse-engineering material (third-party APK / decompiled sources)
+reverse/
+
+# Local test artifacts
+*.mp4
+*.log
+*.tmp
+*.txt
+*.png
+/window*.xml
+/*.bat
+/tools/api.txt
+/tools/android_cmd.txt
+/tools/*.txt
+/tools/*.log
+
+# One-off reverse/debug tooling
+/tools/test_*
+/tools/apkcheck*
+/tools/check_apk*
+/tools/check_dex*
+/tools/checkdex*
+/tools/crop_nav*
+/tools/decode_txt*
+/tools/display_info*
+/tools/dump_*
+/tools/fps_hist*
+/tools/hash_apk*
+/tools/init_repo*
+/tools/javap_dump*
+/tools/make_docs_images*
+/tools/motion_test*
+/tools/mp4info*
+/tools/parse_nodes*
+/tools/probe*
+/tools/screen_install*
+/tools/find_python*
+/tools/install_bg*
+/tools/install_capture*
+
+# Keep only curated documentation images
+!docs/images/*.png
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

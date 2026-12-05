@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6A00</color>
+    <color name="accent_2">#FF9A3D</color>
+    <color name="bg">#F4F5F7</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_2">#FFF7F8FA</color>
+    <color name="text_primary">#FF141414</color>
+    <color name="text_secondary">#FF6B6F76</color>
+    <color name="outline">#14000000</color>
+    <color name="glass_tint">#99FFFFFF</color>
+    <color name="glass_stroke">#66FFFFFF</color>
+    <color name="icon_bg">#FF000000</color>
+    <color name="icon_fg">#FF34C759</color>
+</resources>

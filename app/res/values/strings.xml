@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">即时重放</string>
+    <string name="accessibility_label">即时重放 · 触摸与音量键</string>
+    <string name="accessibility_desc">用于在录屏画面中绘制触摸点位与轨迹，并支持双击音量下键保存最近回放。不会读取屏幕文字或应用内容。</string>
+</resources>
