@@ -1,5 +1,11 @@
 # 即时重放（原 HyperReplay）开发进度存档
 
+> **2026-12-05 11:15 GitHub 仓库准备**
+> - 本地 git 仓库已初始化：`main` 分支，root commit `1184e42`，65 个文件、9,562 行。
+> - 已排除：`dist/`、`*.apk`、`*.keystore`、`reverse/`、`*.mp4`、`*.log`、`*.txt`、临时截图与调试脚本。
+> - 远端计划：`https://github.com/Agoying/HyperReplay`；仓库尚未创建（GitHub API 404，`gh` 未安装，当前无 GitHub 登录凭据）。
+> - README 与 docs 图片已生成：`README.md`、`docs/images/{main,touch,files,icon}.png`。
+>
 > **2026-12-05 11:00 v1.0 封包（覆盖下方旧状态）**
 > - 应用名：**即时重放**；包名保持 `com.hyperreplay`，不丢失已有录制文件。
 > - 图标：黑色底 `#000000` + 绿色 `#34C759` 原有回环/播放图形；adaptive icon / round icon 同步。
